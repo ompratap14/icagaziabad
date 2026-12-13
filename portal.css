@@ -1,0 +1,6 @@
+.links .erp-link{font-weight:700;color:#1149aa;border:1px solid #a8c5f0;padding:9px 13px;border-radius:4px;white-space:nowrap}
+.links .erp-link:hover{background:#eaf3ff}
+.footer-grid{grid-template-columns:1.4fr .8fr .8fr .8fr}
+.footer-grid a{overflow-wrap:anywhere}
+@media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}}

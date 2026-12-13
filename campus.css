@@ -1,0 +1,56 @@
+body .topbar{display:none!important}
+body .nav{background:white!important;top:0;border:0;box-shadow:0 3px 20px #08254910}
+body .nav-inner{width:94%;max-width:1500px;min-height:78px;padding:8px 0}
+body .nav .brand-logo{width:56px;height:56px}
+body .nav .links a.btn,.choices a:first-child{background:linear-gradient(115deg,#ff982f,#ffca60)!important;color:#071d41!important;border:0;border-radius:14px}
+@media(min-width:961px){body .nav .links{gap:clamp(10px,1.6vw,30px)}body .nav .links a{font-size:14px}body .nav .links .erp-link{margin-left:2vw}}
+@media(max-width:960px){body .nav .menu{display:block!important}body .nav .links{display:none!important}body .nav .links.open{display:flex!important;position:absolute;inset:100% 0 auto;background:white;flex-direction:column;padding:20px;gap:14px}}
+#campus{position:relative;isolation:isolate;display:grid;place-items:center;text-align:center;min-height:clamp(580px,calc(94svh - 78px),940px);padding:65px 4% 105px;background:#102f55;color:white;border-radius:0 0 36px 36px;overflow:hidden;margin-bottom:56px}
+#campus .frame,#campus:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0;transition:opacity 1.6s,transform 11s ease-out}
+#campus .showing{opacity:1;transform:scale(1.075)}
+#campus:after{content:"";opacity:1;z-index:-1;background:linear-gradient(#03183759,#021637a8 55%,#041939c9)}
+.welcome>img{width:95px;border-radius:50%;margin:auto;box-shadow:0 0 0 5px #ffffff40,0 10px 36px #05162d50}
+.locality{text-transform:uppercase;font:bold 13px Arial;letter-spacing:.21em;color:#ffdc91;margin:22px 0}
+#campus h1{font: bold clamp(42px,6.3vw,108px)/1.05 Georgia,serif;letter-spacing:-.047em;color:white;margin:0 auto 20px;max-width:none;text-shadow:0 3px 25px #02173455}
+.grades{font-size:clamp(15px,1.5vw,22px)}
+.choices,.controls{display:flex;align-items:center;justify-content:center;gap:14px}
+.choices{margin-top:32px;flex-wrap:wrap}
+.choices a,.controls button{background:#08274660;border:1px solid #ffffff99;border-radius:14px;color:white;font-weight:700;padding:16px 24px;backdrop-filter:blur(8px);transition:.35s;cursor:pointer}
+.controls{position:absolute;bottom:28px;font:bold 13px Arial;letter-spacing:.15em}
+.controls button{border-radius:50%;width:42px;height:42px;padding:0;font-size:18px}
+.choices a:hover,.controls button:hover{background:#08774e;transform:translateY(-3px)}
+#campus+.stats{margin-top:0!important;transform:none!important}
+@media(max-width:600px){#campus{padding-inline:16px}.choices{flex-direction:column}.choices a{width:230px}.welcome>img{width:80px}.grades{max-width:300px;margin:auto}}
+@media(prefers-reduced-motion:reduce){#campus .frame{transition:none;transform:none}}
+/* Raised, dimensional treatment for the school crest in the navigation. */
+.nav .brand{perspective:700px}
+.nav .brand-logo{position:relative;transform:rotateY(-13deg) rotateX(5deg);transform-style:preserve-3d;filter:drop-shadow(8px 9px 5px #06264449);box-shadow:inset -5px -5px 8px #0b355433,0 0 0 3px #ffffffa8;border-radius:50%;transition:transform .7s cubic-bezier(.2,.75,.2,1),filter .7s}
+.nav .brand:hover .brand-logo,.nav .brand:focus-visible .brand-logo{transform:rotateY(10deg) rotateX(-4deg) translateY(-3px) scale(1.07);filter:drop-shadow(11px 13px 7px #06264455)}
+@media(prefers-reduced-motion:reduce){.nav .brand-logo{transition:none}}
+/* Keep the 150px source crest front-facing so its lettering remains legible. */
+body .nav .brand-logo{width:72px;height:72px;object-fit:contain;transform:none;filter:contrast(1.08) saturate(1.08);background:#fff;box-shadow:0 3px 0 #d5e3ee,0 8px 14px #092d4e38,0 0 0 3px #fff;border-radius:50%}
+body .nav .brand:hover .brand-logo,body .nav .brand:focus-visible .brand-logo{transform:translateY(-2px);filter:contrast(1.08) saturate(1.08);box-shadow:0 5px 0 #d5e3ee,0 12px 18px #092d4e45,0 0 0 3px #fff}
+body .nav .nav-inner{min-height:88px}
+@media(max-width:600px){body .nav .brand-logo{width:62px;height:62px}}
+/* ICA crest palette across the full experience */
+:root{--ica-saffron:#ed7626;--ica-green:#087841;--ica-navy:#0b294d;--ica-gold:#f8bd47}
+body .nav{border-bottom:4px solid;border-image:linear-gradient(90deg,var(--ica-saffron) 0 31%,var(--ica-gold) 31% 43%,#fff 43% 55%,var(--ica-green) 55% 78%,var(--ica-navy) 78%) 1}
+body .nav .links a.active{color:var(--ica-saffron)}
+body .nav .links a.active:after{background:var(--ica-green)}
+body .nav .links .erp-link{background:#e8f6ed!important;color:#08683c!important;border:1px solid #95cda9!important;border-radius:14px}
+#campus:after{background:linear-gradient(120deg,#062b548c,#06553a59 56%,#aa4b194d),linear-gradient(0deg,#061832ad,#06183220)}
+#campus .locality{color:#ffd47b}
+#campus .choices a:first-child{background:linear-gradient(110deg,#ed7626,#f8bd47)!important;color:#142947!important}
+#campus .choices a:nth-child(2){border-color:#a9d7bb;background:#086b46aa}
+body .eyebrow{color:var(--ica-saffron)}
+body .section-head h2:after{content:'';display:block;width:72px;height:5px;margin-top:14px;border-radius:10px;background:linear-gradient(90deg,var(--ica-saffron) 0 45%,var(--ica-gold) 45% 66%,var(--ica-green) 66%)}
+body .stats-grid{box-shadow:0 15px 45px #0b294d14;border-radius:24px}
+body .stats-grid .stat{border-top:5px solid var(--ica-saffron)}
+body .stats-grid .stat:nth-child(2){border-top-color:var(--ica-green)}
+body .stats-grid .stat:nth-child(3){border-top-color:var(--ica-navy)}
+body .stats-grid .stat:nth-child(4){border-top-color:var(--ica-gold)}
+body .grid-3 .card{border-radius:24px;box-shadow:0 15px 35px #0b294d0d}
+body .band{background:linear-gradient(135deg,#092c50,#075d43);border-radius:34px;margin:20px 2%}
+body .band .btn,body .cta-box .btn{background:var(--ica-saffron);color:#fff}
+body .page-hero{background:linear-gradient(115deg,var(--ica-navy),#08653f)}
+body footer{border-top:6px solid;border-image:linear-gradient(90deg,var(--ica-saffron),var(--ica-gold),var(--ica-green),var(--ica-navy)) 1}

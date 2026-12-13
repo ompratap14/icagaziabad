@@ -1,0 +1,15 @@
+/* Full text occupies its final space throughout the writing animation. */
+.typing-word{display:inline-block;white-space:nowrap}
+.typing-letter{visibility:hidden;position:relative}
+.typing-letter.written{visibility:visible}
+.typing-letter.writing:after{content:'';position:absolute;right:-.035em;top:.12em;height:.86em;width:3px;border-radius:2px;background:#ef7927}
+.reveal.enter-left{transform:translateX(-24px);transition:opacity 1.5s ease,transform 1.5s cubic-bezier(.2,.7,.2,1);transition-delay:var(--entrance-delay,0ms)}
+.reveal.enter-right{transform:translateX(24px);transition:opacity 1.5s ease,transform 1.5s cubic-bezier(.2,.7,.2,1);transition-delay:var(--entrance-delay,0ms)}
+.academy-book,.book-shadow{animation-duration:14s}
+.turning-page{animation-duration:16s}
+.reveal.in-view.enter-left,.reveal.in-view.enter-right{transform:translateX(0);opacity:1}
+.btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px #102b4626}
+.btn:active{transform:translateY(0)}
+@media(max-width:560px){.reveal.enter-left{transform:translateX(-12px)}.reveal.enter-right{transform:translateX(12px)}.reveal.in-view{transform:none}}
+@media(prefers-reduced-motion:reduce){.typing-letter{visibility:visible}.typing-letter.writing:after{display:none}.reveal.enter-left,.reveal.enter-right{opacity:1;transform:none;transition:none}.btn:hover{transform:none}}

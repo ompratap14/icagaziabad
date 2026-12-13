@@ -1,0 +1,56 @@
+/* Colours drawn from the supplied ICA logo. */
+:root{--saffron:#ed7626;--forest:#087841;--navy:#0b294d;--orange-wash:#fff1e5;--green-wash:#eaf6ee;--blue-wash:#eaf1fb}
+.topbar{background:var(--navy);color:#eaf1fb}
+.nav{border-bottom:3px solid transparent;border-image:linear-gradient(90deg,var(--saffron) 0 33%,#fff 33% 66%,var(--forest) 66%) 1}
+.links .erp-link{background:var(--green-wash);border-color:#aad5b8;color:#075e34}
+.links .btn{background:#dc6118;color:#fff}
+.links .btn:hover,.btn:hover{background:#bd4f12}
+.hero{background:var(--navy)}
+.hero:before{background:linear-gradient(90deg,#0b294df5 0%,#0b294de0 40%,#075b4370 100%),url('https://d3bat55ebwjhsf.cloudfront.net/schools/cover/user_root_user%40ezy.com/Indian_Children_Academy.jpg') center/cover}
+.hero .eyebrow{color:#ffc494}
+.hero .actions .secondary{background:#087841;border:1px solid #60b689;color:#fff}
+.hero .actions .secondary:hover{background:#056030}
+.stats{margin-top:0;padding-top:48px;padding-bottom:10px;display:flow-root;background:#fff}
+.stats-grid{border:0;overflow:hidden;border-radius:24px}
+.stat:nth-child(1){background:var(--orange-wash)}
+.stat:nth-child(2){background:var(--green-wash)}
+.stat:nth-child(3){background:var(--blue-wash)}
+.stat:nth-child(4){background:#fff6e7}
+.stat:nth-child(1) strong,.stat:nth-child(4) strong{color:#a7470c}
+.stat:nth-child(2) strong{color:#086335}
+.stat:nth-child(3) strong{color:#123e77}
+.stat span{color:#4f626e}
+.stat:first-child{padding-left:25px}
+.grid-3 .card:nth-child(1){background:var(--orange-wash)!important;border-color:#f4d3b8!important}
+.grid-3 .card:nth-child(2){background:var(--green-wash)!important;border-color:#c4dfcc!important}
+.grid-3 .card:nth-child(3){background:var(--blue-wash)!important;border-color:#c9d9ef!important}
+.card:nth-child(1) h3{color:#a7470c}.card:nth-child(2) h3{color:#086335}.card:nth-child(3) h3{color:#123e77}
+.card:nth-child(1) .icon{background:#ed7626;color:#fff}
+.card:nth-child(2) .icon{background:#087841;color:#fff}
+.card:nth-child(3) .icon{background:#123e77;color:#fff}
+section[style*='var(--cream)']{background:#edf7f0!important}
+section[style*='var(--sky)']{background:#fff2e8!important}
+.checklist li:before{color:#087841}
+.band{background:#0b294d;box-shadow:inset 0 5px 0 #ed7626}
+.band .eyebrow{color:#ffbe87}
+.band .actions .btn{background:#ed7626;color:#fff}
+.page-hero{background:linear-gradient(115deg,#0b294d 0 58%,#075d3c 100%)}
+.page-hero:after{background:#ef792740}
+.cta-box{background:#087841;border-color:#087841}
+.cta-box h2,.cta-box p{color:#fff}
+.cta-box .btn{background:#fff1e5;color:#9a4009}
+.cta-box .btn:hover{background:#ffdfc5}
+.step:nth-child(odd){background:#fff5ec;border-color:#f0d4bb}
+.step:nth-child(even){background:#edf8f0;border-color:#bfddca}
+.step:nth-child(odd):before{background:#b95113}
+.step:nth-child(even):before{background:#087841}
+.contact-card{background:#0b294d;border-top:5px solid #ed7626}
+.contact-card .eyebrow{color:#ffc494}
+.form .btn{background:#087841;color:#fff}
+.form .btn:hover{background:#056030}
+footer{background:#0b294d;border-top:5px solid #087841}
+footer h3{color:#ffc494}
+footer a:hover{color:#ffc494}
+.timeline-item:before{background:#ed7626;box-shadow:0 0 0 2px #ed7626}
+@media(max-width:560px){.stats{margin-top:0;padding-top:32px}.stat:first-child{padding-left:12px}}
+

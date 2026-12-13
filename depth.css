@@ -1,0 +1,18 @@
+/* A layered, CSS-only 3D scene with pointer parallax on capable devices. */
+.hero{min-height:760px;--pointer-x:0;--pointer-y:0;overflow:hidden}
+.hero:before{background:linear-gradient(90deg,#092445 0%,#092445ed 47%,#09244585 100%),url('https://d3bat55ebwjhsf.cloudfront.net/schools/cover/user_root_user%40ezy.com/Indian_Children_Academy.jpg') center/cover}
+.hero:after{display:none}
+.hero-content{max-width:1200px;padding:110px 0 125px;pointer-events:none}
+.hero-content>*{position:relative;z-index:4;pointer-events:auto}
+.hero h1{max-width:650px;font-size:clamp(4rem,6.7vw,7rem);line-height:.97}
+.hero p{max-width:560px}
+.depth-scene{position:absolute;z-index:2;top:50%;right:max(3vw,calc((100vw - 1260px)/2));width:min(42vw,580px);height:min(42vw,580px);transform:translateY(-49%);perspective:1100px;pointer-events:none}
+.depth-stage{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--tilt-x,-7deg)) rotateY(var(--tilt-y,-16deg));transition:transform .45s cubic-bezier(.2,.7,.2,1);animation:scene-float 9s ease-in-out infinite alternate}
+.depth-halo{position:absolute;border-radius:50%;border:1px solid #ffffff7a;transform-style:preserve-3d}.depth-halo-outer{inset:5%;transform:translateZ(-75px);box-shadow:0 0 0 22px #f18a2821,0 0 0 50px #168c5619}.depth-halo-inner{inset:17%;border-color:#ffd7a1c0;transform:translateZ(5px)}
+.depth-photo{position:absolute;border-radius:28px;background-size:cover;background-position:center;box-shadow:0 35px 60px #06183288;border:5px solid #ffffffde;backface-visibility:hidden}.depth-photo-back{width:49%;height:58%;right:1%;top:10%;background-image:url('https://d3bat55ebwjhsf.cloudfront.net/schools/gallery/2655/2025-08-29_16-50-46/qw8g/2024-02-27_4.webp');transform:translateZ(35px) rotate(11deg)}.depth-photo-front{width:53%;height:65%;left:6%;bottom:9%;background-image:url('https://d3bat55ebwjhsf.cloudfront.net/schools/cover/user_root_user%40ezy.com/Indian_Children_Academy.jpg');transform:translateZ(105px) rotate(-9deg)}
+.depth-emblem{position:absolute;width:130px;height:130px;right:11%;bottom:5%;display:grid;place-items:center;background:#fff;border-radius:50%;box-shadow:0 20px 45px #06183288,0 0 0 8px #ffffff44;transform:translateZ(185px);animation:emblem-breathe 5s ease-in-out infinite alternate}.depth-emblem img{width:112px;height:112px;object-fit:contain}.depth-label{position:absolute;padding:13px 19px;border-radius:14px;background:#ffffffea;color:#0b2446;font:800 .72rem/1.2 'DM Sans',sans-serif;letter-spacing:.13em;box-shadow:0 17px 35px #06183270}.depth-label-top{right:5%;top:2%;transform:translateZ(150px) rotate(5deg)}.depth-label-bottom{left:10%;bottom:2%;background:#ef7927;color:#fff;transform:translateZ(170px) rotate(-5deg)}
+@keyframes scene-float{from{translate:0 -10px}to{translate:0 12px}}@keyframes emblem-breathe{from{scale:.96}to{scale:1.04}}
+@media(max-width:1050px){.depth-scene{right:-9%;width:48vw;height:48vw;opacity:.77}.hero-content{z-index:3}.hero h1{max-width:660px}}
+@media(max-width:850px){.depth-scene{right:-15%;top:45%;width:65vw;height:65vw;opacity:.43}.hero-content{position:relative}.hero:before{background:linear-gradient(90deg,#092445f4,#092445c9),url('https://d3bat55ebwjhsf.cloudfront.net/schools/cover/user_root_user%40ezy.com/Indian_Children_Academy.jpg') center/cover}}
+@media(max-width:560px){.hero{min-height:700px}.hero-content{padding:65px 0 100px}.hero h1{font-size:clamp(3.3rem,12vw,4.8rem)}.depth-scene{width:300px;height:300px;right:-90px;top:70%;opacity:.38}.depth-label{display:none}}
+@media(prefers-reduced-motion:reduce){.depth-stage,.depth-emblem{animation:none!important;transition:none!important}.depth-stage{transform:rotateX(-7deg) rotateY(-16deg)}}
