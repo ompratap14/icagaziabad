@@ -24,16 +24,7 @@ function erpLink(className = '') {
   link.className = className;
   return link;
 }
-document.querySelectorAll('.links').forEach(nav => {
-  nav.insertBefore(erpLink('erp-link'), nav.querySelector('.btn'));
-});
-document.querySelectorAll('.footer-grid').forEach(footer => {
-  const section = document.createElement('div');
-  const heading = document.createElement('h3');
-  heading.textContent = 'School portal';
-  section.append(heading, erpLink());
-  footer.append(section);
-});
+
 
 const fieldNames = {
   admissions: ['parent_name', 'phone', 'email', 'class_applying_for', 'message'],

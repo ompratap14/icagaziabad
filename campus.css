@@ -54,3 +54,5 @@ body .band{background:linear-gradient(135deg,#092c50,#075d43);border-radius:34px
 body .band .btn,body .cta-box .btn{background:var(--ica-saffron);color:#fff}
 body .page-hero{background:linear-gradient(115deg,var(--ica-navy),#08653f)}
 body footer{border-top:6px solid;border-image:linear-gradient(90deg,var(--ica-saffron),var(--ica-gold),var(--ica-green),var(--ica-navy)) 1}
+
+.edumaxim-footer{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:18px 0 28px;border-top:1px solid #ffffff29}.edumaxim-footer a{color:#fff;text-decoration:none}.edumaxim-footer a:hover{color:#ffd078}.edumaxim-credit{display:inline-flex;align-items:center;gap:10px}.edumaxim-credit img{width:38px;height:38px;object-fit:cover;border-radius:9px}.edumaxim-login{font-weight:700}.edumaxim-footer strong{color:#ffc34f}
