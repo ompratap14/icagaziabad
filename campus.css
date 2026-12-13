@@ -68,3 +68,8 @@ footer .edumaxim-login{display:inline-flex;align-items:center;padding:11px 17px;
 footer .edumaxim-login:hover{background:#d3eddd;color:#06522d}
 footer .edumaxim-credit img{flex:none}
 @media(max-width:680px){footer .footer-grid{grid-template-columns:1fr 1fr;gap:25px}footer .footer-grid>div:first-child{grid-column:1/-1}footer .edumaxim-footer{align-items:flex-start;flex-direction:column}}
+/* Clear, stationary navigation selection */
+body .nav .links>a:not(.btn){padding:9px 12px;border-radius:10px;transition:background-color .2s,color .2s;transform:none!important}
+body .nav .links>a:not(.btn):hover{background:#eef6f2;color:#08683c}
+body .nav .links>a.active:not(.btn){background:#fff0e5;color:#a74d12;font-weight:750}
+body .nav .links>a.active:after,body .nav .links>a:hover:after{display:none!important;content:none!important}
